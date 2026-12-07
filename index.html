@@ -35,7 +35,7 @@ nav ul a:hover{background-size:100% 2px;color:var(--b)}
 .lang button[aria-current=true]{color:var(--b);border-bottom:2px solid var(--b)}
 .lang button:disabled{opacity:.4;cursor:not-allowed}
 .menu{display:none;font:500 .75rem var(--h);background:none;border:var(--line);padding:6px 10px}
-@media(max-width:980px){.menu{display:block}
+@media(max-width:1120px){.menu{display:block}
 nav ul{display:none;position:absolute;top:56px;left:0;right:0;background:var(--w);border-bottom:var(--line);flex-direction:column;padding:12px var(--pad) 20px;gap:12px}
 nav ul.open{display:flex}.lang{margin-left:auto}}
 /* sections */
@@ -51,30 +51,27 @@ h2{font-size:clamp(1.9rem,4.4vw,3.6rem);max-width:20ch;line-height:1.05}
 .hero .wrap{display:grid;grid-template-columns:1.5fr 1fr;min-height:calc(100vh - 57px)}
 .hl{padding:32px 0 64px;display:flex;flex-direction:column;justify-content:space-between;gap:32px}
 .meta{font:500 .75rem var(--h);letter-spacing:.1em;border-bottom:var(--line);padding-bottom:12px}
-h1{font-size:clamp(3.4rem,11.5vw,10.5rem);font-weight:700;text-transform:uppercase;animation:up .9s cubic-bezier(.2,.7,.2,1) both}
-h1 span{display:block}h1 .dot{color:var(--b)}
+h1{font-size:clamp(1.9rem,4.4vw,3.9rem);line-height:1.05;letter-spacing:-.025em;font-weight:700;text-transform:uppercase;animation:up .9s cubic-bezier(.2,.7,.2,1) both}
+h1 span{display:inline-block}h1 .dot{color:var(--b)}
 @keyframes up{from{opacity:0;transform:translateY(30px)}}
-.role{font:700 clamp(1.1rem,2vw,1.6rem)/1.2 var(--h)}
-.role small{display:block;font:500 .85rem var(--h);color:var(--b);letter-spacing:.1em;margin-top:6px}
+.role{font:700 clamp(1.5rem,3.4vw,3rem)/1.1 var(--h);letter-spacing:-.02em;text-transform:uppercase}
+.role i{font-style:normal;color:var(--b);font-weight:500;padding:0 .2em}
+.role span{display:inline-block;color:var(--b)}
 .quote{font:italic 400 clamp(1.4rem,2.4vw,2rem)/1.3 var(--s);max-width:28ch}
 .hl p.sup{max-width:52ch;color:#333}
 .cta{display:flex;gap:12px;flex-wrap:wrap}
-.hr{border-left:var(--line);position:relative;display:grid;grid-template-rows:1fr auto}
-.portrait{position:relative;background:repeating-linear-gradient(135deg,#d9d9d9 0 2px,#ececec 2px 14px);filter:grayscale(1);min-height:320px;display:grid;place-items:center;text-align:center;font:500 .75rem var(--h);letter-spacing:.1em;color:#555}
-.portrait img{width:100%;height:100%;object-fit:cover;position:absolute;inset:0}
-.blue{background:var(--b);color:#fff;padding:20px 24px;display:flex;justify-content:space-between;align-items:flex-end;font:700 clamp(3rem,7vw,6.5rem)/.85 var(--h);letter-spacing:-.04em}
+.hr{border-left:var(--line);position:relative;display:flex}
+.blue{flex:1;background:var(--b);color:#fff;padding:clamp(20px,3vw,40px);display:flex;flex-direction:column;justify-content:space-between;align-items:flex-start;font:700 clamp(5rem,13vw,12rem)/.82 var(--h);letter-spacing:-.06em}
 .blue span:nth-child(2){font-family:"Noto Naskh Arabic","Geeza Pro",serif;font-weight:700}
 .scroll{position:absolute;left:var(--pad);bottom:18px;font:500 .7rem var(--h);letter-spacing:.1em;display:flex;align-items:center;gap:10px}
 .scroll::after{content:"";width:1px;height:36px;background:var(--k);animation:s 1.8s ease-in-out infinite;transform-origin:top}
 @keyframes s{50%{transform:scaleY(.3)}}
-@media(max-width:860px){.hero .wrap{grid-template-columns:1fr}.hr{border-left:0;border-top:var(--line);min-height:70vw}.scroll{display:none}}
+@media(max-width:860px){.hero .wrap{grid-template-columns:1fr}.hr{border-left:0;border-top:var(--line);min-height:56vw}.blue{flex-direction:row;flex-wrap:wrap;align-items:flex-end;font-size:clamp(3.5rem,18vw,7rem)}.scroll{display:none}}
 /* about */
 .two{display:grid;grid-template-columns:1fr 1fr;gap:clamp(28px,6vw,96px);align-items:start}
 .two .bio p{margin-bottom:1.1em;max-width:60ch}
 .two .bio p:first-child::first-line{font-weight:600}
-.fig{background:var(--g);aspect-ratio:4/5;position:relative;filter:grayscale(1);display:grid;place-items:center;font:500 .75rem var(--h);letter-spacing:.1em;color:#555;border:var(--line)}
-.fig::after{content:"";position:absolute;right:-14px;bottom:-14px;width:40%;height:30%;background:var(--b);z-index:-1}
-@media(max-width:860px){.two{grid-template-columns:1fr}}
+.rule{margin-top:48px;width:120px;height:12px;background:var(--b)}
 /* rows */
 .row{display:grid;grid-template-columns:minmax(120px,1fr) 3fr;gap:24px;border-top:var(--line);padding:28px 0}
 .yr{font:700 clamp(1.6rem,3.2vw,2.8rem)/1 var(--h);letter-spacing:-.03em}
@@ -87,12 +84,12 @@ h1 span{display:block}h1 .dot{color:var(--b)}
 ul.d{padding-left:1.1em}
 @media(max-width:700px){.row{grid-template-columns:1fr;gap:8px}.row.main{margin:0 calc(-1*var(--pad));padding:28px var(--pad)}}
 /* expertise */
-.grid4{display:grid;grid-template-columns:repeat(4,1fr);border-top:var(--line);border-left:var(--line);margin-top:48px}
+.grid4{display:grid;grid-template-columns:repeat(3,1fr);border-top:var(--line);border-left:var(--line);margin-top:48px}
 .grid4>div{border-right:var(--line);border-bottom:var(--line);padding:28px 22px 36px}
 .grid4 b{font:700 .85rem var(--h);color:var(--b);display:block;margin-bottom:6px}
 .grid4 h3{font-size:1.15rem;letter-spacing:0;margin-bottom:18px}
 .grid4 li{list-style:none;padding:7px 0;border-top:1px solid #ccc;font-size:.95rem}
-@media(max-width:1000px){.grid4{grid-template-columns:1fr 1fr}}@media(max-width:560px){.grid4{grid-template-columns:1fr}}
+@media(max-width:860px){.grid4{grid-template-columns:1fr}}
 /* languages */
 .langs{background:var(--k);color:#fff}
 .langs h2{color:#fff}
@@ -107,34 +104,10 @@ ul.d{padding-left:1.1em}
 .int{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:0;margin-top:48px;border-top:var(--line)}
 .int article{padding:24px 28px 36px 0;display:flex;flex-direction:column;gap:14px}
 .int article+article{border-left:var(--line);padding-left:28px}
-.int .ph{aspect-ratio:3/2;background:var(--g);filter:grayscale(1);display:grid;place-items:center;font:500 .7rem var(--h);letter-spacing:.1em;color:#666}
-.int article:nth-child(2) .ph{aspect-ratio:1}.int article:nth-child(3) .ph{aspect-ratio:3/4}
+.int .n{font:700 clamp(3.5rem,8vw,7rem)/.9 var(--h);letter-spacing:-.05em;color:var(--b);margin-bottom:12px}
 .int h3{font-size:clamp(1.2rem,2.2vw,1.7rem);line-height:1.1}
 .int p{color:#333;max-width:42ch}
 @media(max-width:860px){.int{grid-template-columns:1fr}.int article+article{border-left:0;border-top:var(--line);padding-left:0}}
-/* work */
-.filters{display:flex;flex-wrap:wrap;gap:8px;margin:40px 0 32px}
-.filters button{font:500 .75rem var(--h);letter-spacing:.06em;background:none;border:var(--line);padding:9px 14px;cursor:pointer;transition:.2s}
-.filters button:hover{border-color:var(--b);color:var(--b)}
-.filters button[aria-pressed=true]{background:var(--k);color:#fff}
-#projects{display:grid;grid-template-columns:repeat(12,1fr);gap:24px}
-.pr{grid-column:span 4;display:flex;flex-direction:column;gap:12px;border-top:var(--line);padding-top:14px}
-.pr.wide{grid-column:span 8}
-.pr .cv{background:var(--g);aspect-ratio:16/10;display:grid;place-items:center;font:700 2.4rem var(--h);color:#bbb;letter-spacing:-.03em;filter:grayscale(1);overflow:hidden}
-.pr.type .cv{display:none}
-.pr.type h3{font-size:clamp(1.5rem,2.6vw,2.2rem)}
-.pr .cat{font:500 .75rem var(--h);letter-spacing:.08em;color:var(--b)}
-.pr h3{font-size:1.35rem;line-height:1.1}
-.pr .lc{font:500 .8rem var(--h)}
-.pr p{color:#444;font-size:.95rem}
-.pr details{border-top:1px solid #ccc;padding-top:8px;font-size:.9rem}
-.pr summary{cursor:pointer;font:500 .8rem var(--h)}
-.pr .cmp{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:10px}
-.pr .cmp div+div{font-family:var(--s);font-style:italic}
-.pr .btn{align-self:flex-start;padding:11px 18px;margin-top:auto}
-.pr .btn[aria-disabled=true]{opacity:.45;pointer-events:none}
-.note{margin-top:32px;font-size:.9rem;color:#555;max-width:70ch;border-left:3px solid var(--b);padding-left:14px}
-@media(max-width:860px){.pr,.pr.wide{grid-column:span 12}}
 /* contact */
 .contact{background:var(--b);color:#fff;border-bottom:0}
 .contact .label{color:#fff}
@@ -165,7 +138,7 @@ footer small{display:block;color:#aaa;margin-top:8px;letter-spacing:0;font-famil
 <a class="logo" href="#home" aria-label="Nassima — home">NASSIMA<i>.</i></a>
 <button class="menu" aria-expanded="false" aria-controls="links">MENU</button>
 <ul id="links">
-<li><a href="#home" data-i18n="nav.home">HOME</a></li><li><a href="#about" data-i18n="nav.about">ABOUT</a></li><li><a href="#education" data-i18n="nav.education">EDUCATION</a></li><li><a href="#experience" data-i18n="nav.experience">EXPERIENCE</a></li><li><a href="#expertise" data-i18n="nav.expertise">EXPERTISE</a></li><li><a href="#work" data-i18n="nav.work">WORK</a></li><li><a href="#contact" data-i18n="nav.contact">CONTACT</a></li>
+<li><a href="#home" data-i18n="nav.home">HOME</a></li><li><a href="#about" data-i18n="nav.about">ABOUT</a></li><li><a href="#education" data-i18n="nav.education">EDUCATION</a></li><li><a href="#experience" data-i18n="nav.experience">EXPERIENCE</a></li><li><a href="#expertise" data-i18n="nav.expertise">EXPERTISE</a></li><li><a href="#languages" data-i18n="nav.languages">LANGUAGES</a></li><li><a href="#interests" data-i18n="nav.interests">INTERESTS</a></li><li><a href="#contact" data-i18n="nav.contact">CONTACT</a></li>
 </ul>
 <div class="lang" role="group" aria-label="Language">
 <button data-lang="en" aria-current="true">EN</button><button data-lang="ar" disabled title="Arabic version coming soon">AR</button><button data-lang="fr" disabled title="French version coming soon">FR</button>
@@ -175,14 +148,13 @@ footer small{display:block;color:#aaa;margin-top:8px;letter-spacing:0;font-famil
 <section class="hero" id="home"><div class="wrap">
 <div class="hl">
 <div class="meta">PERSONAL PORTFOLIO / TANGIER, MOROCCO / 2026</div>
-<h1><span>Nassima</span><span>El Guasmi<b class="dot">.</b></span></h1>
-<div class="role">TRANSLATOR.<small>ARABIC / ENGLISH / FRENCH.</small></div>
+<h1><span>Nassima</span> <span>El Guasmi<b class="dot">.</b></span></h1>
+<div class="role">Translator <i>|</i> <span>Arabic – English – French</span></div>
 <p class="quote">“Bridging languages. Interpreting meaning. Connecting perspectives.”</p>
 <p class="sup">I am a Master’s student in Translation at the King Fahd School of Translation, working across Arabic, English, and French. My interests lie at the intersection of language, politics, journalism, and intercultural communication.</p>
-<div class="cta"><a class="btn p" href="#work">EXPLORE MY WORK</a><a class="btn" href="#contact">CONTACT ME</a></div>
+<div class="cta"><a class="btn p" href="#about">ABOUT ME</a><a class="btn" href="#contact">CONTACT ME</a></div>
 </div>
 <div class="hr">
-<div class="portrait" role="img" aria-label="Portrait placeholder"><span>PORTRAIT<br>(replace with your black &amp; white photo)</span></div>
 <div class="blue" aria-hidden="true"><span>AR</span><span>ع</span><span>EN</span><span>FR</span></div>
 </div>
 <div class="scroll">SCROLL</div>
@@ -192,13 +164,13 @@ footer small{display:block;color:#aaa;margin-top:8px;letter-spacing:0;font-famil
 <span class="label">01 / ABOUT</span>
 <div class="two">
 <div><h2>Translation is not just about words. It’s about meaning, context, and perspective.</h2>
-<div class="fig" style="margin-top:48px;max-width:420px" role="img" aria-label="Editorial portrait placeholder">EDITORIAL PORTRAIT</div></div>
+<div class="rule" aria-hidden="true"></div></div>
 <div class="bio">
 <p>I am a Master’s student in Translation at the King Fahd School of Translation in Tangier, Morocco, with Arabic, English, and French as my language combination.</p>
 <p>My academic background is in English language education, complemented by professional experience in teaching and administration.</p>
 <p>I am particularly interested in political and journalistic translation, international affairs, media, and the relationship between language and society.</p>
 <p>I see translation as a means of facilitating communication, transferring knowledge, and connecting different cultural and linguistic perspectives.</p>
-</div></div></div></section>
+</div></div></section>
 
 <section id="education"><div class="wrap">
 <span class="label">02 / EDUCATION</span><h2>Academic background</h2>
@@ -222,7 +194,6 @@ footer small{display:block;color:#aaa;margin-top:8px;letter-spacing:0;font-famil
 <div><b>01</b><h3>TRANSLATION</h3><ul style="padding:0"><li>Arabic ↔ English</li><li>French → English</li><li>French → Arabic</li></ul></div>
 <div><b>02</b><h3>WRITING AND RESEARCH</h3><ul style="padding:0"><li>Academic Writing</li><li>Editing and Proofreading</li><li>Research and Information Analysis</li></ul></div>
 <div><b>03</b><h3>DIGITAL SKILLS</h3><ul style="padding:0"><li>Microsoft Word</li><li>Microsoft Excel</li><li>Microsoft PowerPoint</li><li>AI Tools</li><li>Canva</li></ul></div>
-<div><b>04</b><h3>COMMUNICATION</h3><ul style="padding:0"><li>Multilingual Communication</li><li>Intercultural Communication</li><li>Professional Communication</li></ul></div>
 </div></div></section>
 
 <section class="langs" id="languages"><div class="wrap">
@@ -236,20 +207,13 @@ footer small{display:block;color:#aaa;margin-top:8px;letter-spacing:0;font-famil
 <section id="interests"><div class="wrap">
 <span class="label">06 / INTERESTS</span><h2>What I explore</h2>
 <div class="int">
-<article><div class="ph" role="img" aria-label="Image placeholder">IMAGE</div><h3>POLITICAL AND JOURNALISTIC TRANSLATION</h3><p>An interest in political discourse, journalistic language, terminology, and the challenges of translating context-sensitive texts.</p></article>
-<article><div class="ph" role="img" aria-label="Image placeholder">IMAGE</div><h3>INTERNATIONAL RELATIONS</h3><p>An interest in global affairs, political developments, international communication, and the way narratives shape public understanding.</p></article>
-<article><div class="ph" role="img" aria-label="Image placeholder">IMAGE</div><h3>MEDIA AND JOURNALISM</h3><p>Exploring the relationship between language, information, media, and public discourse.</p></article>
+<article><span class="n" aria-hidden="true">01</span><h3>POLITICAL AND JOURNALISTIC TRANSLATION</h3><p>An interest in political discourse, journalistic language, terminology, and the challenges of translating context-sensitive texts.</p></article>
+<article><span class="n" aria-hidden="true">02</span><h3>INTERNATIONAL RELATIONS</h3><p>An interest in global affairs, political developments, international communication, and the way narratives shape public understanding.</p></article>
+<article><span class="n" aria-hidden="true">03</span><h3>MEDIA AND JOURNALISM</h3><p>Exploring the relationship between language, information, media, and public discourse.</p></article>
 </div></div></section>
 
-<section id="work"><div class="wrap">
-<span class="label">07 / SELECTED WORK</span><h2>Translation and writing portfolio</h2>
-<div class="filters" id="filters" role="group" aria-label="Filter projects"></div>
-<div id="projects"></div>
-<p class="note">These are editable placeholders, not published work. To add a project, copy one object in the <code>PROJECTS</code> array at the bottom of this file and fill in your own details; the layout updates automatically.</p>
-</div></section>
-
 <section class="contact" id="contact"><div class="wrap">
-<span class="label">08 / CONTACT</span>
+<span class="label">07 / CONTACT</span>
 <h2>Let’s start a conversation.</h2>
 <p class="sup">Open to translation opportunities, internships, academic collaboration, and professional connections.</p>
 <div class="cd">
@@ -269,34 +233,6 @@ footer small{display:block;color:#aaa;margin-top:8px;letter-spacing:0;font-famil
 </div></footer>
 
 <script>
-/* ===== EDIT HERE: portfolio projects =====
-   category: one of CATEGORIES. layout: "wide" | "type" | "" (default card).
-   original / translation: optional text. pdf: optional link to a PDF. url: optional project link. */
-const CATEGORIES=["Arabic–English Translation","English–Arabic Translation","French Translation","Political and Journalistic Texts","Academic Research","Writing and Editorial Projects"];
-const PROJECTS=[
- {title:"Project title (placeholder)",category:"Arabic–English Translation",langs:"AR → EN",desc:"Short description of the text, its context and the translation challenges. Replace with your own work.",original:"",translation:"",pdf:"",url:"",layout:"wide"},
- {title:"Project title (placeholder)",category:"English–Arabic Translation",langs:"EN → AR",desc:"Short description of your project.",original:"",translation:"",pdf:"",url:""},
- {title:"Project title (placeholder)",category:"French Translation",langs:"FR → EN",desc:"Short description of your project.",original:"",translation:"",pdf:"",url:"",layout:"type"},
- {title:"Project title (placeholder)",category:"Political and Journalistic Texts",langs:"AR / EN / FR",desc:"Short description of your project.",original:"",translation:"",pdf:"",url:""},
- {title:"Project title (placeholder)",category:"Academic Research",langs:"EN",desc:"Short description of your project.",original:"",translation:"",pdf:"",url:""},
- {title:"Project title (placeholder)",category:"Writing and Editorial Projects",langs:"EN",desc:"Short description of your project.",original:"",translation:"",pdf:"",url:"",layout:"wide"}
-];
-const esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
-const box=document.getElementById("projects"),fil=document.getElementById("filters");
-function card(p,i){
- const cmp=(p.original||p.translation)?`<details><summary>Original and translation</summary><div class="cmp"><div dir="auto">${esc(p.original)}</div><div dir="auto">${esc(p.translation)}</div></div></details>`:"";
- const pdf=p.pdf?` <a class="btn" href="${esc(p.pdf)}" target="_blank" rel="noopener">PDF PREVIEW</a>`:"";
- const view=`<a class="btn p" href="${p.url?esc(p.url):'#work'}"${p.url?'':' aria-disabled="true"'}>VIEW PROJECT</a>`;
- return `<article class="pr ${p.layout||""}"><div class="cv" aria-hidden="true">${String(i+1).padStart(2,"0")}</div><span class="cat">${esc(p.category.toUpperCase())}</span><h3>${esc(p.title)}</h3><span class="lc">${esc(p.langs)}</span><p>${esc(p.desc)}</p>${cmp}<div>${view}${pdf}</div></article>`;
-}
-function render(cat){
- box.innerHTML=PROJECTS.map((p,i)=>[p,i]).filter(([p])=>!cat||p.category===cat).map(([p,i])=>card(p,i)).join("");
- fil.querySelectorAll("button").forEach(b=>b.setAttribute("aria-pressed",String((b.dataset.c||"")===(cat||""))));
-}
-fil.innerHTML=["",...CATEGORIES].map(c=>`<button data-c="${esc(c)}" aria-pressed="false">${c?esc(c):"All"}</button>`).join("");
-fil.addEventListener("click",e=>{const b=e.target.closest("button");if(b)render(b.dataset.c)});
-render("");
-
 /* mobile menu */
 const mb=document.querySelector(".menu"),ul=document.getElementById("links");
 mb.addEventListener("click",()=>{const o=ul.classList.toggle("open");mb.setAttribute("aria-expanded",o)});
